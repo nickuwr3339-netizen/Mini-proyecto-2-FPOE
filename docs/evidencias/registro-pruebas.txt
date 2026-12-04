@@ -1,0 +1,35 @@
+P01 [PASS] Iniciar partida con palabras.txt válido :: Palabra elegida: «vista» (5 letras). Casillas: [ ][ ][ ][ ][ ]. «Intentos restantes: 6 de 6».
+P02 [PASS] Letra repetida en la palabra: se revelan todas sus posiciones :: Casillas: [ ][A][ ][A][ ][ ][A]. Mensaje: «La letra A aparece 3 veces.». «Intentos restantes: 6 de 6».
+P03 [PASS] Letra incorrecta por primera vez :: Antes: «Intentos restantes: 6 de 6». Después: «Intentos restantes: 5 de 6». Mensaje: «La letra X no está en la palabra. Pierdes un intento.».
+P04 [PASS] Repetir una letra incorrecta ya probada :: Antes: «Intentos restantes: 5 de 6». Después: «Intentos restantes: 5 de 6». Mensaje: «Ya probaste la letra X. No se descuenta ningún intento.».
+P05 [PASS] Repetir una letra correcta ya probada :: Antes: «Intentos restantes: 5 de 6». Después: «Intentos restantes: 5 de 6». Casillas: [ ][A][ ][A][ ][ ][A]. Mensaje: «Ya probaste la letra A. No se descuenta ningún intento.».
+P06 [PASS] Dato inválido: un número (5) :: Antes: «Intentos restantes: 5 de 6». Después: «Intentos restantes: 5 de 6». Mensaje: ««5» no es una letra válida. Usa letras de la A a la Z, sin tildes. No se descuenta ningún intento.».
+P07 [PASS] Dato inválido: un espacio :: Antes: «Intentos restantes: 5 de 6». Después: «Intentos restantes: 5 de 6». Mensaje: «El espacio no es una letra válida. Usa letras de la A a la Z, sin tildes. No se descuenta ningún intento.».
+P08 [PASS] Dato inválido: una letra con tilde (á) :: Antes: «Intentos restantes: 5 de 6». Después: «Intentos restantes: 5 de 6». Mensaje: ««á» no es una letra válida. Usa letras de la A a la Z, sin tildes. No se descuenta ningún intento.».
+P09 [PASS] Letra en mayúscula :: Casillas: [P][A][ ][A][ ][ ][A]. Mensaje: «La letra P aparece 1 vez.». «Intentos restantes: 5 de 6».
+P10 [PASS] Victoria :: Estado: «Victoria». Casillas: [P][A][L][A][B][R][A]. «La palabra secreta era: PALABRA». «Resultado guardado en historial.txt». historial.txt: [Sara,palabra,Victoria,1].
+P11 [PASS] Teclear después de la victoria :: Casillas: [P][A][L][A][B][R][A]. Estado: «Victoria». Mensaje: «La partida terminó. Pulsa Nueva partida para jugar otra vez.». Líneas en historial.txt: 1.
+P12 [PASS] Derrota al sexto error :: Estado: «Derrota». «Intentos restantes: 0 de 6». Casillas: [P][A][L][A][B][R][A] (en rojo). historial.txt: [Sara,palabra,Victoria,1, Sara,palabra,Derrota,6].
+P13 [PASS] Teclear después de la derrota :: Casillas: [P][A][L][A][B][R][A]. Estado: «Derrota». Mensaje: «La partida terminó. Pulsa Nueva partida para jugar otra vez.». Líneas en historial.txt: 2.
+P14 [PASS] Ver historial después de dos partidas :: Título: «Historial de partidas (2)». Lista: [Sara · palabra · Victoria · 1 error, Sara · palabra · Derrota · 6 errores].
+P14b [PASS] Volver a consultar el historial :: Título: «Historial de partidas (2)». Registros: 2.
+P15 [PASS] Ver historial antes de que exista el archivo :: Mensaje: «No hay partidas guardadas.». ¿Se creó historial.txt? no.
+P16 [PASS] Nombre vacío :: Error: «Escribe el nombre del jugador.». Casillas creadas: ninguna.
+P17 [PASS] Nombre con solo espacios :: Error: «Escribe el nombre del jugador.». Casillas creadas: ninguna.
+P18 [PASS] Nombre con coma («Sara,Luis») :: Error: «El nombre no puede contener comas.». Casillas creadas: ninguna.
+P19 [PASS] palabras.txt ausente :: Estado: «No se pudo iniciar la partida». Mensaje: «No se encontró palabras.txt en la carpeta «run».». Botón habilitado: true.
+P20 [PASS] palabras.txt vacío :: Estado: «No se pudo iniciar la partida». Mensaje: «palabras.txt está vacío o no tiene palabras válidas.».
+P21 [PASS] palabras.txt inaccesible :: Estado: «No se pudo iniciar la partida». Mensaje: «No se pudo leer palabras.txt: acceso denegado.».
+icacls deny: archivo procesado: palabras.txt
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos | restore: archivo procesado: palabras.txt
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+P22 [PASS] Reintentar después de un error de archivo :: Estado: «Pulsa una letra en el teclado». Casillas: [ ][ ][ ][ ][ ][ ][ ]. «Intentos restantes: 6 de 6».
+P23 [PASS] Nueva partida reinicia el tablero :: Casillas: [ ][ ][ ][ ][ ][ ][ ]. «Intentos restantes: 6 de 6». Letras probadas: «».
+P24 [PASS] Fallo al escribir el historial :: Estado: «Victoria». Casillas: [P][A][L][A][B][R][A]. Aviso: «No se pudo guardar en historial.txt: historial.txt (Acceso denegado)». historial.txt: [Ana,sol,Victoria,0].
+P25 [PASS] Agregar al historial cuando la última línea no termina en salto de línea :: historial.txt: [Ana,sol,Victoria,0, Sara,palabra,Victoria,0].
+P25b [PASS] historial.txt inaccesible al consultar :: Mensaje: «No se pudo leer historial.txt: acceso denegado.».
+icacls historial deny: archivo procesado: historial.txt
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos | restore: archivo procesado: historial.txt
+Se procesaron correctamente 1 archivos; error al procesar 0 archivos
+P26 [PASS] Teclado físico: la letra se procesa sin escribirla en un campo :: Casillas: [ ][A][ ][A][ ][ ][A]. Campo de nombre: «Sara». Mensaje: «La letra A aparece 3 veces.».
+P27 [PASS] Teclado físico: escribir en el campo de nombre no cuenta como jugada :: Campo de nombre: «Saral». Casillas: [ ][A][ ][A][ ][ ][A]. «Letras probadas: A» → «Letras probadas: A».

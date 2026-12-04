@@ -1,0 +1,73 @@
+.window {
+    -fx-background-color: white;
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.title-bar {
+    -fx-background-color: #f0f0f0;
+    -fx-border-color: transparent transparent #cfcfcf transparent;
+    -fx-padding: 10 14 10 14;
+    -fx-font-weight: bold;
+}
+
+.board {
+    -fx-border-color: #cfcfcf;
+    -fx-background-color: #fafafa;
+    -fx-padding: 14;
+}
+
+.board:focused {
+    -fx-border-color: #8aa4c8;
+}
+
+.letter-box {
+    -fx-min-width: 36px;
+    -fx-min-height: 40px;
+    -fx-alignment: center;
+    -fx-border-color: #8c8c8c;
+    -fx-background-color: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* Letras que no se adivinaron, reveladas al perder */
+.letter-box-missed {
+    -fx-text-fill: #c62828;
+    -fx-border-color: #c62828;
+}
+
+.status {
+    -fx-font-weight: bold;
+}
+
+.status-win {
+    -fx-text-fill: #2e7d32;
+    -fx-font-size: 18px;
+}
+
+.status-loss {
+    -fx-text-fill: #c62828;
+    -fx-font-size: 18px;
+}
+
+.muted {
+    -fx-text-fill: #6b6b6b;
+}
+
+.small-muted {
+    -fx-text-fill: #8a8a8a;
+    -fx-font-size: 12px;
+}
+
+.error-text {
+    -fx-text-fill: #c62828;
+}
+
+.ok-text {
+    -fx-text-fill: #2e7d32;
+}
+
+.history-title {
+    -fx-font-weight: bold;
+}
